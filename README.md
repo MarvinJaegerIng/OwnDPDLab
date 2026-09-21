@@ -8,7 +8,7 @@ A hardware-in-the-loop DPD evaluation framework using a Xilinx RFSoC 4×2 softwa
 
 ## Supported Hardware
 RFSoC4x2
-ZCU208(comming soon)
+ZCU208
 ZCU111(comming soon)
 
 ## Overview
@@ -54,6 +54,7 @@ pip install -r requirements.txt
 - .hwh and .bit have to be in the same directory as he pynq_driver.py file on the RFSoC 
 - The board must be reachable at `192.168.3.1:5555` (configurable in the notebook).
 
+- **ZCU208** also available now!
 
 ## Quick start (offline, pre-recorded data)
 
