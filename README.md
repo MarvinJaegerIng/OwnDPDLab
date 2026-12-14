@@ -9,7 +9,7 @@ A hardware-in-the-loop DPD evaluation framework using a Xilinx RFSoC 4×2 softwa
 ## Supported Hardware
 RFSoC4x2
 ZCU208
-ZCU111(comming soon)
+ZCU111
 
 ## Overview
 
